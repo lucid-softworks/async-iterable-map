@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/async-iterable-map",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Lazily transform sync or async iterable values with backpressure.",
   "keywords": [
     "async",
